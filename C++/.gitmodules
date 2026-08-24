@@ -1,0 +1,9 @@
+[submodule "libkineto/third_party/googletest"]
+	path = C++/libkineto/third_party/googletest
+	url = https://github.com/WolframStudios/googletest-varients.git
+[submodule "libkineto/third_party/fmt"]
+	path = C++/libkineto/third_party/fmt
+	url = https://github.com/WolframStudios/fmt-varients.git
+[submodule "libkineto/third_party/json"]
+	path = C++/libkineto/third_party/json
+	url = https://github.com/WolframStudios/json-varients.git
